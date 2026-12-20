@@ -1,0 +1,3 @@
+-keep class com.aivideotextremover.app.data.** { *; }
+-keep class com.aivideotextremover.app.network.** { *; }
+-dontwarn com.google.errorprone.annotations.**
